@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgot Password - Katihar Engineering College</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+
+    <div class="login-container">
+        <div class="logo-area">
+            <i class="fas fa-graduation-cap logo-icon"></i>
+            <h2>KATIHAR ENGINEERING COLLEGE</h2>
+            <p class="subtitle">Reset Your Password</p>
+        </div>
+
+        <form id="resetForm">
+            <p class="instruction-text">
+                Enter the Email Address or Registration Number associated with your account. We will send you a link to reset your password.
+            </p>
+
+            <div class="input-group">
+                <i class="fas fa-envelope input-icon"></i>
+                <input type="text" id="resetInput" placeholder="Email or Registration No." required>
+            </div>
+
+            <!-- Changed onclick to ID for Robust JS handling -->
+            <button type="button" class="login-btn" id="resetActionBtn">SEND RESET LINK</button>
+
+            <div class="footer-links center-link">
+                <a href="index.html"><i class="fas fa-arrow-left"></i> Back to Login</a>
+            </div>
+        </form>
+
+        <div id="successMessage" class="success-screen" style="display: none;">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Link Sent!</h3>
+            <p>Please check your email inbox for instructions to reset your password.</p>
+            <button class="login-btn" onclick="window.location.href='index.html'">RETURN TO LOGIN</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

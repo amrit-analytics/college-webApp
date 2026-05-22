@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Katihar Engineering College</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Unified CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+
+    <div class="dashboard-container">
+        
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="brand">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>KEC <span class="mobile-hide">Connect</span></h3>
+            </div>
+            <ul class="menu">
+                <li class="active"><a href="#"><i class="fas fa-th-large"></i> <span>Dashboard</span></a></li>
+                <li><a href="profile.html"><i class="fas fa-user-graduate"></i> <span>My Profile</span></a></li>
+                <li><a href="#"><i class="fas fa-book-open"></i> <span>Academics</span></a></li>
+                <li><a href="timetable.html"><i class="fas fa-calendar-alt"></i> <span>Time Table</span></a></li>
+                <li><a href="#"><i class="fas fa-file-signature"></i> <span>Exams & Results</span></a></li>
+                <li><a href="#"><i class="fas fa-book-reader"></i> <span>Library</span></a></li>
+                <li><a href="#"><i class="fas fa-rupee-sign"></i> <span>Fee Details</span></a></li>
+                <li><a href="#"><i class="fas fa-bed"></i> <span>Hostel</span></a></li>
+                <li><a href="settings.html"><i class="fas fa-cog"></i> <span>Settings</span></a></li>
+            </ul>
+            <div class="logout-btn">
+                <a href="index.html"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            
+            <header>
+                <div class="header-title">
+                    <i class="fas fa-bars" id="sidebar-toggle"></i>
+                    <h2>Dashboard</h2>
+                </div>
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search...">
+                </div>
+                <div class="user-area">
+                    <div class="icon-box"><i class="fas fa-bell"></i><span class="notification-dot"></span></div>
+                    <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                    <div class="profile-img">
+                        <img src="assets/Amrit.jpg">
+                    </div>
+                    <div class="user-name">
+                        <h4>Amit Kumar</h4>
+                        <p>B.Tech (CSE)</p>
+                    </div>
+                </div>
+            </header>
+
+            <!-- STATS CARDS -->
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-info"><h3>85%</h3><p>Attendance</p></div>
+                    <div class="card-icon" style="color: #00d4ff;"><i class="fas fa-user-check"></i></div>
+                </div>
+                <div class="card">
+                    <div class="card-info"><h3>8.9</h3><p>CGPA</p></div>
+                    <div class="card-icon" style="color: #ffeb3b;"><i class="fas fa-star"></i></div>
+                </div>
+                <div class="card">
+                    <div class="card-info"><h3>No Dues</h3><p>Fees</p></div>
+                    <div class="card-icon" style="color: #00e676;"><i class="fas fa-check-circle"></i></div>
+                </div>
+                <div class="card">
+                    <div class="card-info"><h3>2 Books</h3><p>Library</p></div>
+                    <div class="card-icon" style="color: #ff4081;"><i class="fas fa-book"></i></div>
+                </div>
+            </div>
+
+            <!-- CHARTS & NOTICES -->
+            <div class="content-grid">
+                <div class="panel chart-panel">
+                    <div class="panel-header">
+                        <h3>Semester Performance</h3>
+                        <select><option>Year 2024</option></select>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="performanceChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="panel notice-panel">
+                    <div class="panel-header">
+                        <h3>Notice Board</h3>
+                        <a href="#">View All</a>
+                    </div>
+                    <div class="notice-list">
+                        <div class="notice-item">
+                            <div class="date-box"><span>09</span><small>DEC</small></div>
+                            <div class="notice-desc"><h4>Exams</h4><p>Starting 15th Dec.</p></div>
+                        </div>
+                        <div class="notice-item">
+                            <div class="date-box"><span>05</span><small>DEC</small></div>
+                            <div class="notice-desc"><h4>Tech Fest</h4><p>Submission deadline.</p></div>
+                        </div>
+                        <div class="notice-item">
+                            <div class="date-box"><span>01</span><small>DEC</small></div>
+                            <div class="notice-desc"><h4>Holiday</h4><p>College closed.</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TIMETABLE -->
+            <div class="panel full-width">
+                <div class="panel-header">
+                    <h3>Today's Classes</h3>
+                    <p id="currentDate">Loading...</p>
+                </div>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Time</th><th>Subject</th><th>Faculty</th><th>Room</th><th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>09:30 AM</td><td>Data Structures</td><td>Prof. Sharma</td><td>LH-101</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>11:00 AM</td><td>Operating Systems</td><td>Dr. Verma</td><td>LH-102</td>
+                                <td><span class="status ongoing">Ongoing</span></td>
+                            </tr>
+                            <tr>
+                                <td>02:00 PM</td><td>Computer Networks</td><td>Prof. Das</td><td>Lab-02</td>
+                                <td><span class="status upcoming">Upcoming</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Chart JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Unified JS -->
+    <script src="script.js"></script>
+</body>
+</html>

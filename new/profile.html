@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Katihar Engineering College</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Link to your existing style.css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Elements -->
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+
+    <div class="dashboard-container">
+        
+        <!-- SIDEBAR (Same as Dashboard, but 'My Profile' is active) -->
+        <aside class="sidebar">
+            <div class="brand">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>KEC <span class="mobile-hide">Connect</span></h3>
+            </div>
+            
+            <ul class="menu">
+                <li><a href="dashboard.html"><i class="fas fa-th-large"></i> <span>Dashboard</span></a></li>
+                <li class="active"><a href="profile.html"><i class="fas fa-user-graduate"></i> <span>My Profile</span></a></li>
+                <li><a href="#"><i class="fas fa-book-open"></i> <span>Academics</span></a></li>
+                <li><a href="#"><i class="fas fa-calendar-alt"></i> <span>Time Table</span></a></li>
+                <li><a href="#"><i class="fas fa-file-signature"></i> <span>Exams & Results</span></a></li>
+                <li><a href="#"><i class="fas fa-book-reader"></i> <span>Library</span></a></li>
+                <li><a href="#"><i class="fas fa-rupee-sign"></i> <span>Fee Details</span></a></li>
+                <li><a href="#"><i class="fas fa-bed"></i> <span>Hostel</span></a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> <span>Settings</span></a></li>
+            </ul>
+
+            <div class="logout-btn">
+                <a href="index.html"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            
+            <!-- HEADER -->
+            <header>
+                <div class="header-title">
+                    <i class="fas fa-bars" id="sidebar-toggle"></i>
+                    <h2>My Profile</h2>
+                </div>
+                <!-- Simple Header Actions -->
+                <div class="user-area">
+                    <button class="btn-download"><i class="fas fa-id-card"></i> Download ID Card</button>
+                    <div class="icon-box"><i class="fas fa-bell"></i><span class="notification-dot"></span></div>
+                </div>
+            </header>
+
+            <!-- PROFILE COVER & HEADER -->
+            <div class="profile-header-card">
+                <div class="profile-cover"></div>
+                <div class="profile-info-wrapper">
+                    <div class="profile-avatar">
+                        <img src="assets/Amrit.jpg">
+                        <button class="edit-avatar"><i class="fas fa-camera"></i></button>
+                    </div>
+                    <div class="profile-text">
+                        <h2>Amrit Kumar</h2>
+                        <p class="role">B.Tech -Electronics Engineering(VLSI Design and technology)</p>
+                        <div class="tags">
+                            <span class="tag">Semester 5</span>
+                            <span class="tag">Batch 2023-27</span>
+                        </div>
+                    </div>
+                    <div class="profile-actions">
+                        <button class="btn-primary">Edit Profile</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DETAILS GRID -->
+            <div class="profile-grid">
+                
+                <!-- Personal Details -->
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-user"></i> Personal Details</h3>
+                    </div>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <span class="label">Date of Birth</span>
+                            <span class="value">14 June 2003</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Gender</span>
+                            <span class="value">Male</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Blood Group</span>
+                            <span class="value">O+</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Category</span>
+                            <span class="value">OBC</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Father's Name</span>
+                            <span class="value">Raj Kishor Prasad Das</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Mother's Name</span>
+                            <span class="value">Pushpa devi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-address-book"></i> Contact Information</h3>
+                    </div>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <span class="label">Email ID</span>
+                            <span class="value">ashicruz01@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Phone Number</span>
+                            <span class="value">+91 9526987432</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Emergency Contact</span>
+                            <span class="value">+91 9632587415</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Permanent Address</span>
+                            <span class="value">Sant Colony, Katihar, Bihar - 854105</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Details -->
+                <div class="panel full-width">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-university"></i> Academic Information</h3>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-item">
+                            <span class="label">Registration No.</span>
+                            <span class="value">25639658</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Roll Number</span>
+                            <span class="value">2301045</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Date of Admission</span>
+                            <span class="value">20 July 2023</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Current Status</span>
+                            <span class="value" style="color:#00e676;">Active</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Script JS -->
+    <script src="script.js"></script>
+</body>
+</html>

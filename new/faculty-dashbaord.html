@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Panel - Katihar Engineering College</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="brand">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>KEC <span class="mobile-hide">Faculty</span></h3>
+            </div>
+            
+            <ul class="menu">
+                <li class="active"><a href="#"><i class="fas fa-th-large"></i> <span>Dashboard</span></a></li>
+                <li><a href="#"><i class="fas fa-user-tie"></i> <span>My Profile</span></a></li>
+                <li><a href="#"><i class="fas fa-users"></i> <span>Students List</span></a></li>
+                <li><a href="#"><i class="fas fa-clipboard-check"></i> <span>Mark Attendance</span></a></li>
+                <li><a href="#"><i class="fas fa-file-upload"></i> <span>Upload Marks</span></a></li>
+                <li><a href="#"><i class="fas fa-book"></i> <span>Course Materials</span></a></li>
+                <li><a href="#"><i class="fas fa-envelope-open-text"></i> <span>Leave Requests</span></a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> <span>Settings</span></a></li>
+            </ul>
+
+            <div class="logout-btn">
+                <a href="index.html"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <div class="header-title">
+                    <i class="fas fa-bars" id="sidebar-toggle"></i>
+                    <h2>Faculty Dashboard</h2>
+                </div>
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search student, subject...">
+                </div>
+                <div class="user-area">
+                    <div class="icon-box"><i class="fas fa-bell"></i><span class="notification-dot"></span></div>
+                    <div class="profile-img">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" alt="Faculty">
+                    </div>
+                    <div class="user-name">
+                        <h4>Prof. R.K. Sharma</h4>
+                        <p>Dept. of CSE</p>
+                    </div>
+                </div>
+            </header>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-info"><h3>04</h3><p>Lectures Today</p></div>
+                    <div class="card-icon" style="color: #00d4ff;"><i class="fas fa-chalkboard-teacher"></i></div>
+                </div>
+                <div class="card">
+                    <div class="card-info"><h3>12</h3><p>Pending Assignments</p></div>
+                    <div class="card-icon" style="color: #ffeb3b;"><i class="fas fa-tasks"></i></div>
+                </div>
+                <div class="card">
+                    <div class="card-info"><h3>05</h3><p>Leave Requests</p></div>
+                    <div class="card-icon" style="color: #ff4081;"><i class="fas fa-envelope-open"></i></div>
+                </div>
+                <div class="card">
+                    <div class="card-info"><h3>120</h3><p>Total Students</p></div>
+                    <div class="card-icon" style="color: #00e676;"><i class="fas fa-users"></i></div>
+                </div>
+            </div>
+
+            <div class="content-grid">
+                <div class="panel chart-panel">
+                    <div class="panel-header">
+                        <h3>Class Attendance Trends</h3>
+                        <select><option>This Week</option></select>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="facultyChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="panel notice-panel">
+                    <div class="panel-header">
+                        <h3>Pending Tasks</h3>
+                        <a href="#">View All</a>
+                    </div>
+                    <div class="notice-list">
+                        <div class="notice-item">
+                            <div class="date-box" style="background: #ff4081;"><span>!</span></div>
+                            <div class="notice-desc"><h4>Upload Marks</h4><p>CS-301 Mid-Sem</p></div>
+                        </div>
+                        <div class="notice-item">
+                            <div class="date-box" style="background: #ffeb3b; color:#000;"><span>3</span></div>
+                            <div class="notice-desc"><h4>Verify Leaves</h4><p>3rd Year Students</p></div>
+                        </div>
+                        <div class="notice-item">
+                            <div class="date-box" style="background: #00d4ff;"><span>1</span></div>
+                            <div class="notice-desc"><h4>Dept Meeting</h4><p>At 2:00 PM Today</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel full-width">
+                <div class="panel-header">
+                    <h3>Upcoming Lectures</h3>
+                    <p id="currentDate">Loading...</p>
+                </div>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Time</th><th>Subject Code</th><th>Subject Name</th><th>Batch/Sem</th><th>Room</th><th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>09:30 AM</td><td>CS-301</td><td>Data Structures</td><td>Sem 5 (CSE)</td><td>LH-101</td>
+                                <td><button class="status completed" style="border:none; cursor:pointer;">Marked</button></td>
+                            </tr>
+                            <tr>
+                                <td>11:00 AM</td><td>CS-502</td><td>Database Systems</td><td>Sem 3 (CSE)</td><td>Lab-02</td>
+                                <td><button class="status ongoing" style="border:none; cursor:pointer;">Mark Attendance</button></td>
+                            </tr>
+                            <tr>
+                                <td>02:00 PM</td><td>CS-701</td><td>AI & ML</td><td>Sem 7 (CSE)</td><td>LH-105</td>
+                                <td><button class="status upcoming" style="border:none; cursor:pointer;">Upcoming</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Table - Katihar Engineering College</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+
+    <div class="dashboard-container">
+        
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="brand">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>KEC <span class="mobile-hide">Connect</span></h3>
+            </div>
+            
+            <ul class="menu">
+                <li><a href="dashboard.html"><i class="fas fa-th-large"></i> <span>Dashboard</span></a></li>
+                <li><a href="profile.html"><i class="fas fa-user-graduate"></i> <span>My Profile</span></a></li>
+                <li><a href="#"><i class="fas fa-book-open"></i> <span>Academics</span></a></li>
+                <li class="active"><a href="timetable.html"><i class="fas fa-calendar-alt"></i> <span>Time Table</span></a></li>
+                <li><a href="#"><i class="fas fa-file-signature"></i> <span>Exams & Results</span></a></li>
+                <li><a href="#"><i class="fas fa-book-reader"></i> <span>Library</span></a></li>
+                <li><a href="#"><i class="fas fa-rupee-sign"></i> <span>Fee Details</span></a></li>
+                <li><a href="#"><i class="fas fa-bed"></i> <span>Hostel</span></a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> <span>Settings</span></a></li>
+            </ul>
+
+            <div class="logout-btn">
+                <a href="index.html"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            
+            <!-- HEADER -->
+            <header>
+                <div class="header-title">
+                    <i class="fas fa-bars" id="sidebar-toggle"></i>
+                    <h2>Time Table</h2>
+                </div>
+                <div class="user-area">
+                    <button class="btn-download"><i class="fas fa-download"></i> PDF</button>
+                    <div class="profile-img">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" alt="User">
+                    </div>
+                </div>
+            </header>
+
+            <!-- FILTERS & TABS -->
+            <div class="timetable-wrapper">
+                
+                <!-- Controls -->
+                <div class="controls-bar">
+                    <div class="filter-group">
+                        <select>
+                            <option>Semester 5</option>
+                            <option>Semester 4</option>
+                        </select>
+                        <select>
+                            <option>Section A</option>
+                            <option>Section B</option>
+                        </select>
+                    </div>
+                    <div class="current-date-display">
+                        <i class="far fa-calendar"></i> <span id="timetableDate">Today</span>
+                    </div>
+                </div>
+
+                <!-- Day Tabs -->
+                <div class="day-tabs">
+                    <button class="day-btn active" onclick="openDay(event, 'Mon')">Mon</button>
+                    <button class="day-btn" onclick="openDay(event, 'Tue')">Tue</button>
+                    <button class="day-btn" onclick="openDay(event, 'Wed')">Wed</button>
+                    <button class="day-btn" onclick="openDay(event, 'Thu')">Thu</button>
+                    <button class="day-btn" onclick="openDay(event, 'Fri')">Fri</button>
+                    <button class="day-btn" onclick="openDay(event, 'Sat')">Sat</button>
+                </div>
+
+                <!-- SCHEDULE CONTENT -->
+                
+                <!-- MONDAY -->
+                <div id="Mon" class="day-schedule active-day">
+                    
+                    <div class="class-card">
+                        <div class="time-slot">
+                            <span class="start">09:30</span>
+                            <span class="end">10:30 AM</span>
+                        </div>
+                        <div class="class-details">
+                            <div class="subject-info">
+                                <h4>Data Structures & Algo</h4>
+                                <p>CS-301 • Lecture</p>
+                            </div>
+                            <div class="faculty-info">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                                <span>Prof. R.K. Sharma</span>
+                                <span class="room-badge">LH-101</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="class-card">
+                        <div class="time-slot">
+                            <span class="start">10:30</span>
+                            <span class="end">11:30 AM</span>
+                        </div>
+                        <div class="class-details">
+                            <div class="subject-info">
+                                <h4>Operating Systems</h4>
+                                <p>CS-302 • Lecture</p>
+                            </div>
+                            <div class="faculty-info">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                                <span>Dr. Anjali Verma</span>
+                                <span class="room-badge">LH-101</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Break Slot -->
+                    <div class="break-slot">
+                        <span><i class="fas fa-mug-hot"></i> Lunch Break (11:30 - 12:30)</span>
+                    </div>
+
+                    <div class="class-card lab-session">
+                        <div class="time-slot">
+                            <span class="start">12:30</span>
+                            <span class="end">02:30 PM</span>
+                        </div>
+                        <div class="class-details">
+                            <div class="subject-info">
+                                <h4>DBMS Lab</h4>
+                                <p>CS-305P • Practical</p>
+                            </div>
+                            <div class="faculty-info">
+                                <i class="fas fa-desktop"></i>
+                                <span>Prof. S. Das</span>
+                                <span class="room-badge">Lab-02</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- TUESDAY (Demo Content) -->
+                <div id="Tue" class="day-schedule">
+                    <div class="class-card">
+                        <div class="time-slot">
+                            <span class="start">09:30</span>
+                            <span class="end">10:30 AM</span>
+                        </div>
+                        <div class="class-details">
+                            <div class="subject-info">
+                                <h4>Mathematics III</h4>
+                                <p>MA-301 • Lecture</p>
+                            </div>
+                            <div class="faculty-info">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                                <span>Dr. P. Singh</span>
+                                <span class="room-badge">LH-102</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other days are empty for demo -->
+                <div id="Wed" class="day-schedule"><div class="no-class">No classes scheduled.</div></div>
+                <div id="Thu" class="day-schedule"><div class="no-class">No classes scheduled.</div></div>
+                <div id="Fri" class="day-schedule"><div class="no-class">No classes scheduled.</div></div>
+                <div id="Sat" class="day-schedule"><div class="no-class">No classes scheduled.</div></div>
+
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

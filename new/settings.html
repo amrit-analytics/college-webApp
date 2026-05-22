@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Katihar Engineering College</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+
+    <div class="dashboard-container">
+        
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="brand">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>KEC <span class="mobile-hide">Connect</span></h3>
+            </div>
+            
+            <ul class="menu">
+                <li><a href="dashboard.html"><i class="fas fa-th-large"></i> <span>Dashboard</span></a></li>
+                <li><a href="profile.html"><i class="fas fa-user-graduate"></i> <span>My Profile</span></a></li>
+                <li><a href="#"><i class="fas fa-book-open"></i> <span>Academics</span></a></li>
+                <li><a href="timetable.html"><i class="fas fa-calendar-alt"></i> <span>Time Table</span></a></li>
+                <li><a href="#"><i class="fas fa-file-signature"></i> <span>Exams & Results</span></a></li>
+                <li><a href="#"><i class="fas fa-book-reader"></i> <span>Library</span></a></li>
+                <li><a href="#"><i class="fas fa-rupee-sign"></i> <span>Fee Details</span></a></li>
+                <li><a href="#"><i class="fas fa-bed"></i> <span>Hostel</span></a></li>
+                <li class="active"><a href="settings.html"><i class="fas fa-cog"></i> <span>Settings</span></a></li>
+            </ul>
+
+            <div class="logout-btn">
+                <a href="index.html"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            
+            <!-- HEADER -->
+            <header>
+                <div class="header-title">
+                    <i class="fas fa-bars" id="sidebar-toggle"></i>
+                    <h2>Settings</h2>
+                </div>
+                <div class="user-area">
+                    <div class="profile-img">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" alt="User">
+                    </div>
+                </div>
+            </header>
+
+            <!-- SETTINGS WRAPPER -->
+            <div class="settings-wrapper">
+                
+                <!-- 1. Account Settings -->
+                <div class="panel settings-section">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-user-cog"></i> Account Settings</h3>
+                    </div>
+                    <form class="settings-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Display Name</label>
+                                <input type="text" value="Amrit Kumar" readonly style="opacity: 0.7; cursor: not-allowed;">
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" value="amit.kumar23@kec.ac.in">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="text" value="+91 98765 43210">
+                            </div>
+                            <div class="form-group">
+                                <label>Language</label>
+                                <select>
+                                    <option>English (US)</option>
+                                    <option>Hindi</option>
+                                </select>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- 2. Security & Password -->
+                <div class="panel settings-section">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-shield-alt"></i> Security</h3>
+                    </div>
+                    <form class="settings-form">
+                        <div class="form-group">
+                            <label>Current Password</label>
+                            <input type="password" placeholder="Enter current password">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>New Password</label>
+                                <input type="password" placeholder="Enter new password">
+                            </div>
+                            <div class="form-group">
+                                <label>Confirm Password</label>
+                                <input type="password" placeholder="Confirm new password">
+                            </div>
+                        </div>
+                        <div class="toggle-row">
+                            <div class="toggle-info">
+                                <h4>Two-Factor Authentication</h4>
+                                <p>Enable 2FA via Email for extra security.</p>
+                            </div>
+                            <label class="switch">
+                                <input type="checkbox">
+                                <span class="slider round"></span>
+                            </label>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- 3. Notifications -->
+                <div class="panel settings-section">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-bell"></i> Notifications</h3>
+                    </div>
+                    <div class="toggles-list">
+                        <div class="toggle-row">
+                            <div class="toggle-info">
+                                <h4>Exam Alerts</h4>
+                                <p>Get notified about exam schedules and results.</p>
+                            </div>
+                            <label class="switch">
+                                <input type="checkbox" checked>
+                                <span class="slider round"></span>
+                            </label>
+                        </div>
+                        <div class="toggle-row">
+                            <div class="toggle-info">
+                                <h4>Library Due Dates</h4>
+                                <p>Reminders for book returns.</p>
+                            </div>
+                            <label class="switch">
+                                <input type="checkbox" checked>
+                                <span class="slider round"></span>
+                            </label>
+                        </div>
+                        <div class="toggle-row">
+                            <div class="toggle-info">
+                                <h4>Event Announcements</h4>
+                                <p>Notifications for cultural and tech fests.</p>
+                            </div>
+                            <label class="switch">
+                                <input type="checkbox">
+                                <span class="slider round"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="settings-actions">
+                    <button type="button" class="btn-cancel">Cancel</button>
+                    <button type="button" class="btn-save" onclick="saveSettings()">Save Changes</button>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
